@@ -1,0 +1,79 @@
+/* =========================================
+   IMPOSTAZIONI GENERALI
+   ========================================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #24292f;
+}
+
+
+/* =========================================
+   INTESTAZIONE
+   ========================================= */
+
+header {
+    background-color: #24292f;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+
+/* =========================================
+   CONTENUTO PRINCIPALE
+   ========================================= */
+
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+.contenitore {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* =========================================
+   SCHEDE DEGLI STUDENTI
+   ========================================= */
+
+.scheda {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 4px 8px #00000015;
+    transition: transform 0.2s;
+}
+
+.scheda:hover {
+    transform: translateY(-5px);
+}
+
+.scheda h3 {
+    color: #0969da;
+}
+
+
+/* =========================================
+   PIEDE DELLA PAGINA
+   ========================================= */
+
+footer {
+    background-color: #24292f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
