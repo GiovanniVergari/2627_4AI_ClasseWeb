@@ -57,7 +57,14 @@ main {
     box-shadow: 0 4px 8px #00000015;
     transition: transform 0.2s;
 }
-
+.card-walter {
+  background-color: #f9f9f9;
+  color: #333333;
+  border: 2px dashed #ff5722;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+}
 .scheda:hover {
     transform: translateY(-5px);
 }
