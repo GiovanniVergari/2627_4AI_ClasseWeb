@@ -66,6 +66,14 @@ main {
     color: #0969da;
 }
 
+.card-ursini-saverio {
+   background-color: red;
+   color: white;
+   border: 3px solid navy;
+   border-radius: 20px;
+   text-color: black;
+}
+
 
 /* =========================================
    PIEDE DELLA PAGINA
@@ -80,10 +88,4 @@ footer {
    
 }
 
-.card-ursini-saverio {
-   background-color: red;
-   color: white;
-   border: 3px solid navy;
-   border-radius: 20px;
-   text-color: black;
-}
+
