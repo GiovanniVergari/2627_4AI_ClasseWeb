@@ -76,4 +76,14 @@ footer {
     color: white;
     padding: 15px;
     text-align: center;
+
+   
+}
+
+.card-andrea-ilario {
+   background-color: red;
+   color: white;
+   border: 3px solid navy;
+   border-radius: 20px;
+   text-color: black;
 }
