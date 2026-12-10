@@ -86,3 +86,12 @@ footer {
 }
 
 
+/* =========================================
+   CARD FRANCESCO NACCI
+   ========================================= */
+
+.card-Francesco-Nacci {
+background-color: lightblue;
+border: 2px solid navy;
+border-radius: 15px;
+}
