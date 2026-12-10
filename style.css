@@ -42,6 +42,11 @@ main {
     justify-content: center;
     gap: 20px;
 }
+.card-Alessio {
+background-color: Crimson;
+border: 3px DarkRed;
+border-radius: 15px;
+padding: 25px;
 
 
 /* =========================================
