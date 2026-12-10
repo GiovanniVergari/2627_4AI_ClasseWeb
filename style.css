@@ -62,7 +62,13 @@ padding: 25px;
     box-shadow: 0 4px 8px #00000015;
     transition: transform 0.2s;
 }
-
+            <div class="scheda">
+              <h3>Checco009</h3>          
+              <p>Interessi:motori</p>
+              <p>Linguaggio preferito:Ostunese</p>
+              <p>essere ricco</p>
+            </div>
+}
 .scheda:hover {
     transform: translateY(-5px);
 }
