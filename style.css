@@ -67,8 +67,9 @@ main {
 }
 .card-Alessio {
 background-color: Crimson;
-border: 2px DarkRed;
+border: 3px DarkRed;
 border-radius: 15px;
+padding: 25px;
 }
 
 /* =========================================
