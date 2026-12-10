@@ -65,7 +65,12 @@ main {
 .scheda h3 {
     color: #0969da;
 }
-
+.card-Raffaele-Tamburrano {
+background-color: Lime;
+border: 2px solid navy;
+border-radius: 15px;
+box-shadow: 0 4px 8px #00000015;
+}
 
 /* =========================================
    PIEDE DELLA PAGINA
