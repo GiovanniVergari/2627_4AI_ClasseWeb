@@ -141,3 +141,9 @@ border-radius: 15px;
    border-radius: 15px;
    padding: 25px;
 }
+   
+   .card-alessandro-kandaria {
+background-color: red;
+border: 2px solid navy;
+border-radius: 15px;
+}
