@@ -77,11 +77,18 @@ border: 3px DarkRed;
 border-radius: 15px;
 padding: 25px;
 }
+.card-Raffaele-Tamburrano {
+background-color:Chartreuse ;
+border: 2px solid navy;
+border-radius: 15px;
+box-shadow: 0 4px 8px #00000015;
+}
 
 .card-giuseppe-capriglia {
    background-color:DarkViolet;
    border: 3px Black;
    border-radius: 15px;
+}
 /* =========================================
    PIEDE DELLA PAGINA
    ========================================= */
@@ -94,8 +101,18 @@ footer {
 
    
 }
-
-
+.card-karem-mohammedanour {
+  background-color: lightblue;
+  border: 2px solid navy;
+  border-radius: 15px;
+}
+  
+  
+  
+  
+  
+  
+  
 /* =========================================
    CARD FRANCESCO NACCI
    ========================================= */
@@ -114,4 +131,19 @@ border-radius: 15px;
 background-color: lightblue;
 border: 2px solid navy;
 border-radius: 15px;
+}
+
+.card-andrea-ilario {
+   background-color: red;
+   color: white;
+   border: 3px solid navy;
+   border-radius: 20px;
+   text-color: black;
+}
+
+.card-amedeo-marraffa{
+   background-color: yellow;
+   border: 3px black;
+   border-radius: 15px;
+   padding: 25px;
 }
