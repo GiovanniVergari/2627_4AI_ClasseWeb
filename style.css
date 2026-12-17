@@ -42,12 +42,6 @@ main {
     justify-content: center;
     gap: 20px;
 }
-.card-Alessio {
-background-color: Crimson;
-border: 3px DarkRed;
-border-radius: 15px;
-padding: 25px;
-
 
 /* =========================================
    SCHEDE DEGLI STUDENTI
@@ -77,7 +71,17 @@ padding: 25px;
     color: #0969da;
 }
 
+.card-Alessio {
+background-color: Crimson;
+border: 3px DarkRed;
+border-radius: 15px;
+padding: 25px;
+}
 
+.card-giuseppe-capriglia {
+   background-color:DarkViolet;
+   border: 3px Black;
+   border-radius: 15px;
 /* =========================================
    PIEDE DELLA PAGINA
    ========================================= */
