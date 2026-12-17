@@ -153,3 +153,10 @@ background-color: red;
 border: 2px solid navy;
 border-radius: 15px;
 }
+
+ .card-samuele-cucci{
+    background-color: white;
+    border: 4px red;
+    border-radius: 14px;
+    padding: 20px;
+ }
