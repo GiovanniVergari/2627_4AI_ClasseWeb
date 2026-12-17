@@ -42,12 +42,6 @@ main {
     justify-content: center;
     gap: 20px;
 }
-.card-Alessio {
-background-color: Crimson;
-border: 3px DarkRed;
-border-radius: 15px;
-padding: 25px;
-
 
 /* =========================================
    SCHEDE DEGLI STUDENTI
@@ -76,6 +70,13 @@ padding: 25px;
 .scheda h3 {
     color: #0969da;
 }
+
+.card-Alessio {
+background-color: Crimson;
+border: 3px DarkRed;
+border-radius: 15px;
+padding: 25px;
+}
 .card-Raffaele-Tamburrano {
 background-color:Chartreuse ;
 border: 2px solid navy;
@@ -83,6 +84,11 @@ border-radius: 15px;
 box-shadow: 0 4px 8px #00000015;
 }
 
+.card-giuseppe-capriglia {
+   background-color:DarkViolet;
+   border: 3px Black;
+   border-radius: 15px;
+}
 /* =========================================
    PIEDE DELLA PAGINA
    ========================================= */
