@@ -42,6 +42,11 @@ main {
     justify-content: center;
     gap: 20px;
 }
+.card-Alessio {
+background-color: Crimson;
+border: 3px DarkRed;
+border-radius: 15px;
+padding: 25px;
 
 
 /* =========================================
@@ -57,7 +62,13 @@ main {
     box-shadow: 0 4px 8px #00000015;
     transition: transform 0.2s;
 }
-
+            <div class="scheda">
+              <h3>Checco009</h3>          
+              <p>Interessi:motori</p>
+              <p>Linguaggio preferito:Ostunese</p>
+              <p>essere ricco</p>
+            </div>
+}
 .scheda:hover {
     transform: translateY(-5px);
 }
@@ -65,14 +76,7 @@ main {
 .scheda h3 {
     color: #0969da;
 }
-.card-Raffaele {
-background-color: LawnGreen;
-border: 4px solid navy;
-border-radius: 20px;
-padding: 20px;
-box-shadow: 0 4px 8px #00000015;
 
-}
 
 /* =========================================
    PIEDE DELLA PAGINA
@@ -86,9 +90,33 @@ footer {
 
    
 }
-
-
 .card-karem-mohammedanour {
+  background-color: lightblue;
+  border: 2px solid navy;
+  border-radius: 15px;
+}
+  
+  
+  
+  
+  
+  
+  
+/* =========================================
+   CARD FRANCESCO NACCI
+   ========================================= */
+
+.card-Francesco-Nacci {
+background-color: lightblue;
+border: 2px solid navy;
+border-radius: 15px;
+}
+
+/* =========================================
+   CARD ALEJANDRO RAMOS
+   ========================================= */
+
+.card-alejandro-ramos {
 background-color: lightblue;
 border: 2px solid navy;
 border-radius: 15px;
